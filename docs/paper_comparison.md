@@ -1,0 +1,17 @@
+# Comparación con Dall’Ara et al.
+
+La replicación cruza dos partes del artículo *Random layers for quantum optimal control with exponential expressivity*. Toma el Hamiltoniano de un qubit de la figura 1(c) y usa las ec. (1), (2) y (6) para plantear un problema de síntesis unitaria con Hadamard. El apéndice K fundamenta el cálculo con productos parciales. Los documentos del curso fijan el alcance reducido del proyecto. [Artículo v2](https://arxiv.org/html/2603.08948v2) · [Guía de proyectos](../references/guia_proyectos.pdf).
+
+| Aspecto | Artículo | Este proyecto |
+| --- | --- | --- |
+| Fig. 1(c) | Trayectorias en Bloch con una capa, $H=5Z+uX$, amplitudes aleatorias y $\tau$ hasta 100 | Misma dinámica, $N_P=1,2,3$, prefijos de una base con semilla 42 y malla documentada |
+| Síntesis de compuertas | Tres átomos de Rydberg, objetivo $\mathrm{CNOT}_{1,2}\otimes I_3$ | Un qubit, objetivo Hadamard, amplitudes normalizadas en $[-2,2]$ |
+| Comparación para síntesis | RALLY y dCRAB en Fig. 4 con Nelder–Mead adaptativo. La Fig. 5 emplea L-BFGS-B para estudiar pulsos por capa | RALLY y GRAPE con L-BFGS-B y derivadas analíticas. Variante adicional RALLY-T con igualdad estricta y SLSQP |
+| Presupuesto | Referencia $2^{2n}-1=63$ para síntesis de tres qubits | Referencia $d^2-1=3$ y comparaciones por grados libres o por número de pulsos |
+| Tiempo | Duraciones comparables y estudio con penalización para reducir tiempo | RALLY-T libre parte de $T=30$. RALLY-A, GRAPE y RALLY-T fijo conservan $T=30$ |
+| Convergencia a Haar | Teorema para ensambles de sistemas controlables con muestreo de amplitudes y parámetros. Evidencia estadística para amplitudes fijas en el sistema de los autores | Curvas de estados finales y éxito empírico para un objetivo. La comparación visual conserva la dinámica de la figura |
+| Robustez | Apéndice F, transferencia de estado en seis espines con errores independientes gaussianos de duración o amplitud | Hadamard con desviación multiplicativa común de amplitud y duraciones intactas |
+
+El GitHub de los autores muestra una carpeta pública de hamiltonianos. Una versión indexada del README también describe carpetas separadas de RALLY-T y RALLY-A y lanzadores para transferencia y síntesis. Se pudo revisar ese material visible. Los archivos de optimización enlazados por esa estructura no estuvieron accesibles y las convenciones se cotejaron directamente con el artículo y los PDF locales. El simulador de un qubit implementa sus propias derivadas cerradas de Pauli y una referencia matricial con SciPy. [Repositorio](https://github.com/marcodallara/RALLY) · [README indexado](https://github.com/marcodallara/RALLY/blob/main/README.md).
+
+La familia más expresiva en la muestra de Bloch alcanza valores de $\langle Z\rangle$ menores, como ilustra la figura del artículo. En síntesis, RALLY-T libre tiene una alta fracción de éxito con pocos grados libres y GRAPE mejora claramente al aumentar su presupuesto de pulsos en varias configuraciones. El orden de los métodos depende del presupuesto y de si se iguala el tiempo físico. El efecto de aumentar $N_P$ tampoco es monótono para las tres parametrizaciones RALLY del estudio. Estos resultados corresponden a Hadamard, los límites del modelo y las semillas declaradas. El comportamiento de tres o más qubits, los efectos de ancho de banda y las tasas de convergencia a Haar requieren experimentos propios. [Gráficas y comparación cuantitativa](results_analysis.md) · [Resultados de los barridos](../results/full/sweeps/summary.csv).
