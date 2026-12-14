@@ -1,0 +1,18 @@
+check,error,tolerance,passed
+Hermiticidad,0.0,1e-12,True
+Propagador analítico y expm,7.733856940072339e-14,1e-12,True
+Propagadores con escalados muy distintos,8.455206652451151e-16,1e-12,True
+Unitariedad por pulso,4.440892098500626e-16,1e-12,True
+Unitariedad total,1.3322676295501878e-15,1e-12,True
+Conservación de norma,0.0,1e-12,True
+Orden cronológico,4.47545209131181e-16,1e-12,True
+Invariancia de fase,5.551115123125783e-17,1e-12,True
+Duración cero analítica,0.0,1e-12,True
+Duración cero expm,0.0,1e-12,True
+Derivada local de amplitud y Fréchet,5.551115123125783e-17,1e-12,True
+Óptimo de un pulso,0.0,1e-12,True
+Óptimo de un pulso mediante expm,0.0,1e-12,True
+Gradiente de RALLY-T,4.607790538013745e-11,5e-08,True
+Gradiente de RALLY-A,8.642177251605432e-11,5e-08,True
+Gradiente de GRAPE,8.981057286749916e-10,5e-08,True
+Gradiente de RALLY-T fijo,4.607790538013745e-11,5e-08,True

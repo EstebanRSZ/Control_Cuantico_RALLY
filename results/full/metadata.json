@@ -1,0 +1,74 @@
+{
+  "profile": "full",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.0",
+    "pandas": "2.2.3"
+  },
+  "experiment": {
+    "reference_time": 30.0,
+    "synthesis_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "sweep_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "synthesis_layers": 6,
+    "synthesis_pulses_per_layer": 5,
+    "layer_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      15,
+      20
+    ],
+    "layer_sweep_pulses": 5,
+    "pulse_counts": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "pulse_sweep_layers": 6,
+    "bloch_seed": 42,
+    "bloch_samples": 4001,
+    "robustness_samples": 41
+  },
+  "optimizer": {
+    "maxiter": 500,
+    "ftol": 1e-13,
+    "gtol": 1e-09
+  }
+}

@@ -1,0 +1,881 @@
+run_id,comparison
+capas:1:5:42:GRAPE:1,parámetros
+capas:1:5:42:GRAPE:5,pulsos
+capas:1:5:43:GRAPE:1,parámetros
+capas:1:5:43:GRAPE:5,pulsos
+capas:1:5:44:GRAPE:1,parámetros
+capas:1:5:44:GRAPE:5,pulsos
+capas:1:5:45:GRAPE:1,parámetros
+capas:1:5:45:GRAPE:5,pulsos
+capas:1:5:46:GRAPE:1,parámetros
+capas:1:5:46:GRAPE:5,pulsos
+capas:1:5:47:GRAPE:1,parámetros
+capas:1:5:47:GRAPE:5,pulsos
+capas:1:5:48:GRAPE:1,parámetros
+capas:1:5:48:GRAPE:5,pulsos
+capas:1:5:49:GRAPE:1,parámetros
+capas:1:5:49:GRAPE:5,pulsos
+capas:1:5:50:GRAPE:1,parámetros
+capas:1:5:50:GRAPE:5,pulsos
+capas:1:5:51:GRAPE:1,parámetros
+capas:1:5:51:GRAPE:5,pulsos
+capas:1:5:52:GRAPE:1,parámetros
+capas:1:5:52:GRAPE:5,pulsos
+capas:1:5:53:GRAPE:1,parámetros
+capas:1:5:53:GRAPE:5,pulsos
+capas:1:5:54:GRAPE:1,parámetros
+capas:1:5:54:GRAPE:5,pulsos
+capas:1:5:55:GRAPE:1,parámetros
+capas:1:5:55:GRAPE:5,pulsos
+capas:1:5:56:GRAPE:1,parámetros
+capas:1:5:56:GRAPE:5,pulsos
+capas:1:5:57:GRAPE:1,parámetros
+capas:1:5:57:GRAPE:5,pulsos
+capas:1:5:58:GRAPE:1,parámetros
+capas:1:5:58:GRAPE:5,pulsos
+capas:1:5:59:GRAPE:1,parámetros
+capas:1:5:59:GRAPE:5,pulsos
+capas:1:5:60:GRAPE:1,parámetros
+capas:1:5:60:GRAPE:5,pulsos
+capas:1:5:61:GRAPE:1,parámetros
+capas:1:5:61:GRAPE:5,pulsos
+capas:2:5:42:GRAPE:1,parámetros fijos
+capas:2:5:42:GRAPE:2,parámetros
+capas:2:5:42:GRAPE:10,pulsos
+capas:2:5:43:GRAPE:1,parámetros fijos
+capas:2:5:43:GRAPE:2,parámetros
+capas:2:5:43:GRAPE:10,pulsos
+capas:2:5:44:GRAPE:1,parámetros fijos
+capas:2:5:44:GRAPE:2,parámetros
+capas:2:5:44:GRAPE:10,pulsos
+capas:2:5:45:GRAPE:1,parámetros fijos
+capas:2:5:45:GRAPE:2,parámetros
+capas:2:5:45:GRAPE:10,pulsos
+capas:2:5:46:GRAPE:1,parámetros fijos
+capas:2:5:46:GRAPE:2,parámetros
+capas:2:5:46:GRAPE:10,pulsos
+capas:2:5:47:GRAPE:1,parámetros fijos
+capas:2:5:47:GRAPE:2,parámetros
+capas:2:5:47:GRAPE:10,pulsos
+capas:2:5:48:GRAPE:1,parámetros fijos
+capas:2:5:48:GRAPE:2,parámetros
+capas:2:5:48:GRAPE:10,pulsos
+capas:2:5:49:GRAPE:1,parámetros fijos
+capas:2:5:49:GRAPE:2,parámetros
+capas:2:5:49:GRAPE:10,pulsos
+capas:2:5:50:GRAPE:1,parámetros fijos
+capas:2:5:50:GRAPE:2,parámetros
+capas:2:5:50:GRAPE:10,pulsos
+capas:2:5:51:GRAPE:1,parámetros fijos
+capas:2:5:51:GRAPE:2,parámetros
+capas:2:5:51:GRAPE:10,pulsos
+capas:2:5:52:GRAPE:1,parámetros fijos
+capas:2:5:52:GRAPE:2,parámetros
+capas:2:5:52:GRAPE:10,pulsos
+capas:2:5:53:GRAPE:1,parámetros fijos
+capas:2:5:53:GRAPE:2,parámetros
+capas:2:5:53:GRAPE:10,pulsos
+capas:2:5:54:GRAPE:1,parámetros fijos
+capas:2:5:54:GRAPE:2,parámetros
+capas:2:5:54:GRAPE:10,pulsos
+capas:2:5:55:GRAPE:1,parámetros fijos
+capas:2:5:55:GRAPE:2,parámetros
+capas:2:5:55:GRAPE:10,pulsos
+capas:2:5:56:GRAPE:1,parámetros fijos
+capas:2:5:56:GRAPE:2,parámetros
+capas:2:5:56:GRAPE:10,pulsos
+capas:2:5:57:GRAPE:1,parámetros fijos
+capas:2:5:57:GRAPE:2,parámetros
+capas:2:5:57:GRAPE:10,pulsos
+capas:2:5:58:GRAPE:1,parámetros fijos
+capas:2:5:58:GRAPE:2,parámetros
+capas:2:5:58:GRAPE:10,pulsos
+capas:2:5:59:GRAPE:1,parámetros fijos
+capas:2:5:59:GRAPE:2,parámetros
+capas:2:5:59:GRAPE:10,pulsos
+capas:2:5:60:GRAPE:1,parámetros fijos
+capas:2:5:60:GRAPE:2,parámetros
+capas:2:5:60:GRAPE:10,pulsos
+capas:2:5:61:GRAPE:1,parámetros fijos
+capas:2:5:61:GRAPE:2,parámetros
+capas:2:5:61:GRAPE:10,pulsos
+capas:3:5:42:GRAPE:2,parámetros fijos
+capas:3:5:42:GRAPE:3,parámetros
+capas:3:5:42:GRAPE:15,pulsos
+capas:3:5:43:GRAPE:2,parámetros fijos
+capas:3:5:43:GRAPE:3,parámetros
+capas:3:5:43:GRAPE:15,pulsos
+capas:3:5:44:GRAPE:2,parámetros fijos
+capas:3:5:44:GRAPE:3,parámetros
+capas:3:5:44:GRAPE:15,pulsos
+capas:3:5:45:GRAPE:2,parámetros fijos
+capas:3:5:45:GRAPE:3,parámetros
+capas:3:5:45:GRAPE:15,pulsos
+capas:3:5:46:GRAPE:2,parámetros fijos
+capas:3:5:46:GRAPE:3,parámetros
+capas:3:5:46:GRAPE:15,pulsos
+capas:3:5:47:GRAPE:2,parámetros fijos
+capas:3:5:47:GRAPE:3,parámetros
+capas:3:5:47:GRAPE:15,pulsos
+capas:3:5:48:GRAPE:2,parámetros fijos
+capas:3:5:48:GRAPE:3,parámetros
+capas:3:5:48:GRAPE:15,pulsos
+capas:3:5:49:GRAPE:2,parámetros fijos
+capas:3:5:49:GRAPE:3,parámetros
+capas:3:5:49:GRAPE:15,pulsos
+capas:3:5:50:GRAPE:2,parámetros fijos
+capas:3:5:50:GRAPE:3,parámetros
+capas:3:5:50:GRAPE:15,pulsos
+capas:3:5:51:GRAPE:2,parámetros fijos
+capas:3:5:51:GRAPE:3,parámetros
+capas:3:5:51:GRAPE:15,pulsos
+capas:3:5:52:GRAPE:2,parámetros fijos
+capas:3:5:52:GRAPE:3,parámetros
+capas:3:5:52:GRAPE:15,pulsos
+capas:3:5:53:GRAPE:2,parámetros fijos
+capas:3:5:53:GRAPE:3,parámetros
+capas:3:5:53:GRAPE:15,pulsos
+capas:3:5:54:GRAPE:2,parámetros fijos
+capas:3:5:54:GRAPE:3,parámetros
+capas:3:5:54:GRAPE:15,pulsos
+capas:3:5:55:GRAPE:2,parámetros fijos
+capas:3:5:55:GRAPE:3,parámetros
+capas:3:5:55:GRAPE:15,pulsos
+capas:3:5:56:GRAPE:2,parámetros fijos
+capas:3:5:56:GRAPE:3,parámetros
+capas:3:5:56:GRAPE:15,pulsos
+capas:3:5:57:GRAPE:2,parámetros fijos
+capas:3:5:57:GRAPE:3,parámetros
+capas:3:5:57:GRAPE:15,pulsos
+capas:3:5:58:GRAPE:2,parámetros fijos
+capas:3:5:58:GRAPE:3,parámetros
+capas:3:5:58:GRAPE:15,pulsos
+capas:3:5:59:GRAPE:2,parámetros fijos
+capas:3:5:59:GRAPE:3,parámetros
+capas:3:5:59:GRAPE:15,pulsos
+capas:3:5:60:GRAPE:2,parámetros fijos
+capas:3:5:60:GRAPE:3,parámetros
+capas:3:5:60:GRAPE:15,pulsos
+capas:3:5:61:GRAPE:2,parámetros fijos
+capas:3:5:61:GRAPE:3,parámetros
+capas:3:5:61:GRAPE:15,pulsos
+capas:4:5:42:GRAPE:3,parámetros fijos
+capas:4:5:42:GRAPE:4,parámetros
+capas:4:5:42:GRAPE:20,pulsos
+capas:4:5:43:GRAPE:3,parámetros fijos
+capas:4:5:43:GRAPE:4,parámetros
+capas:4:5:43:GRAPE:20,pulsos
+capas:4:5:44:GRAPE:3,parámetros fijos
+capas:4:5:44:GRAPE:4,parámetros
+capas:4:5:44:GRAPE:20,pulsos
+capas:4:5:45:GRAPE:3,parámetros fijos
+capas:4:5:45:GRAPE:4,parámetros
+capas:4:5:45:GRAPE:20,pulsos
+capas:4:5:46:GRAPE:3,parámetros fijos
+capas:4:5:46:GRAPE:4,parámetros
+capas:4:5:46:GRAPE:20,pulsos
+capas:4:5:47:GRAPE:3,parámetros fijos
+capas:4:5:47:GRAPE:4,parámetros
+capas:4:5:47:GRAPE:20,pulsos
+capas:4:5:48:GRAPE:3,parámetros fijos
+capas:4:5:48:GRAPE:4,parámetros
+capas:4:5:48:GRAPE:20,pulsos
+capas:4:5:49:GRAPE:3,parámetros fijos
+capas:4:5:49:GRAPE:4,parámetros
+capas:4:5:49:GRAPE:20,pulsos
+capas:4:5:50:GRAPE:3,parámetros fijos
+capas:4:5:50:GRAPE:4,parámetros
+capas:4:5:50:GRAPE:20,pulsos
+capas:4:5:51:GRAPE:3,parámetros fijos
+capas:4:5:51:GRAPE:4,parámetros
+capas:4:5:51:GRAPE:20,pulsos
+capas:4:5:52:GRAPE:3,parámetros fijos
+capas:4:5:52:GRAPE:4,parámetros
+capas:4:5:52:GRAPE:20,pulsos
+capas:4:5:53:GRAPE:3,parámetros fijos
+capas:4:5:53:GRAPE:4,parámetros
+capas:4:5:53:GRAPE:20,pulsos
+capas:4:5:54:GRAPE:3,parámetros fijos
+capas:4:5:54:GRAPE:4,parámetros
+capas:4:5:54:GRAPE:20,pulsos
+capas:4:5:55:GRAPE:3,parámetros fijos
+capas:4:5:55:GRAPE:4,parámetros
+capas:4:5:55:GRAPE:20,pulsos
+capas:4:5:56:GRAPE:3,parámetros fijos
+capas:4:5:56:GRAPE:4,parámetros
+capas:4:5:56:GRAPE:20,pulsos
+capas:4:5:57:GRAPE:3,parámetros fijos
+capas:4:5:57:GRAPE:4,parámetros
+capas:4:5:57:GRAPE:20,pulsos
+capas:4:5:58:GRAPE:3,parámetros fijos
+capas:4:5:58:GRAPE:4,parámetros
+capas:4:5:58:GRAPE:20,pulsos
+capas:4:5:59:GRAPE:3,parámetros fijos
+capas:4:5:59:GRAPE:4,parámetros
+capas:4:5:59:GRAPE:20,pulsos
+capas:4:5:60:GRAPE:3,parámetros fijos
+capas:4:5:60:GRAPE:4,parámetros
+capas:4:5:60:GRAPE:20,pulsos
+capas:4:5:61:GRAPE:3,parámetros fijos
+capas:4:5:61:GRAPE:4,parámetros
+capas:4:5:61:GRAPE:20,pulsos
+capas:5:5:42:GRAPE:4,parámetros fijos
+capas:5:5:42:GRAPE:5,parámetros
+capas:5:5:42:GRAPE:25,pulsos
+capas:5:5:43:GRAPE:4,parámetros fijos
+capas:5:5:43:GRAPE:5,parámetros
+capas:5:5:43:GRAPE:25,pulsos
+capas:5:5:44:GRAPE:4,parámetros fijos
+capas:5:5:44:GRAPE:5,parámetros
+capas:5:5:44:GRAPE:25,pulsos
+capas:5:5:45:GRAPE:4,parámetros fijos
+capas:5:5:45:GRAPE:5,parámetros
+capas:5:5:45:GRAPE:25,pulsos
+capas:5:5:46:GRAPE:4,parámetros fijos
+capas:5:5:46:GRAPE:5,parámetros
+capas:5:5:46:GRAPE:25,pulsos
+capas:5:5:47:GRAPE:4,parámetros fijos
+capas:5:5:47:GRAPE:5,parámetros
+capas:5:5:47:GRAPE:25,pulsos
+capas:5:5:48:GRAPE:4,parámetros fijos
+capas:5:5:48:GRAPE:5,parámetros
+capas:5:5:48:GRAPE:25,pulsos
+capas:5:5:49:GRAPE:4,parámetros fijos
+capas:5:5:49:GRAPE:5,parámetros
+capas:5:5:49:GRAPE:25,pulsos
+capas:5:5:50:GRAPE:4,parámetros fijos
+capas:5:5:50:GRAPE:5,parámetros
+capas:5:5:50:GRAPE:25,pulsos
+capas:5:5:51:GRAPE:4,parámetros fijos
+capas:5:5:51:GRAPE:5,parámetros
+capas:5:5:51:GRAPE:25,pulsos
+capas:5:5:52:GRAPE:4,parámetros fijos
+capas:5:5:52:GRAPE:5,parámetros
+capas:5:5:52:GRAPE:25,pulsos
+capas:5:5:53:GRAPE:4,parámetros fijos
+capas:5:5:53:GRAPE:5,parámetros
+capas:5:5:53:GRAPE:25,pulsos
+capas:5:5:54:GRAPE:4,parámetros fijos
+capas:5:5:54:GRAPE:5,parámetros
+capas:5:5:54:GRAPE:25,pulsos
+capas:5:5:55:GRAPE:4,parámetros fijos
+capas:5:5:55:GRAPE:5,parámetros
+capas:5:5:55:GRAPE:25,pulsos
+capas:5:5:56:GRAPE:4,parámetros fijos
+capas:5:5:56:GRAPE:5,parámetros
+capas:5:5:56:GRAPE:25,pulsos
+capas:5:5:57:GRAPE:4,parámetros fijos
+capas:5:5:57:GRAPE:5,parámetros
+capas:5:5:57:GRAPE:25,pulsos
+capas:5:5:58:GRAPE:4,parámetros fijos
+capas:5:5:58:GRAPE:5,parámetros
+capas:5:5:58:GRAPE:25,pulsos
+capas:5:5:59:GRAPE:4,parámetros fijos
+capas:5:5:59:GRAPE:5,parámetros
+capas:5:5:59:GRAPE:25,pulsos
+capas:5:5:60:GRAPE:4,parámetros fijos
+capas:5:5:60:GRAPE:5,parámetros
+capas:5:5:60:GRAPE:25,pulsos
+capas:5:5:61:GRAPE:4,parámetros fijos
+capas:5:5:61:GRAPE:5,parámetros
+capas:5:5:61:GRAPE:25,pulsos
+capas:6:5:42:GRAPE:5,parámetros fijos
+capas:6:5:42:GRAPE:6,parámetros
+capas:6:5:42:GRAPE:30,pulsos
+capas:6:5:43:GRAPE:5,parámetros fijos
+capas:6:5:43:GRAPE:6,parámetros
+capas:6:5:43:GRAPE:30,pulsos
+capas:6:5:44:GRAPE:5,parámetros fijos
+capas:6:5:44:GRAPE:6,parámetros
+capas:6:5:44:GRAPE:30,pulsos
+capas:6:5:45:GRAPE:5,parámetros fijos
+capas:6:5:45:GRAPE:6,parámetros
+capas:6:5:45:GRAPE:30,pulsos
+capas:6:5:46:GRAPE:5,parámetros fijos
+capas:6:5:46:GRAPE:6,parámetros
+capas:6:5:46:GRAPE:30,pulsos
+capas:6:5:47:GRAPE:5,parámetros fijos
+capas:6:5:47:GRAPE:6,parámetros
+capas:6:5:47:GRAPE:30,pulsos
+capas:6:5:48:GRAPE:5,parámetros fijos
+capas:6:5:48:GRAPE:6,parámetros
+capas:6:5:48:GRAPE:30,pulsos
+capas:6:5:49:GRAPE:5,parámetros fijos
+capas:6:5:49:GRAPE:6,parámetros
+capas:6:5:49:GRAPE:30,pulsos
+capas:6:5:50:GRAPE:5,parámetros fijos
+capas:6:5:50:GRAPE:6,parámetros
+capas:6:5:50:GRAPE:30,pulsos
+capas:6:5:51:GRAPE:5,parámetros fijos
+capas:6:5:51:GRAPE:6,parámetros
+capas:6:5:51:GRAPE:30,pulsos
+capas:6:5:52:GRAPE:5,parámetros fijos
+capas:6:5:52:GRAPE:6,parámetros
+capas:6:5:52:GRAPE:30,pulsos
+capas:6:5:53:GRAPE:5,parámetros fijos
+capas:6:5:53:GRAPE:6,parámetros
+capas:6:5:53:GRAPE:30,pulsos
+capas:6:5:54:GRAPE:5,parámetros fijos
+capas:6:5:54:GRAPE:6,parámetros
+capas:6:5:54:GRAPE:30,pulsos
+capas:6:5:55:GRAPE:5,parámetros fijos
+capas:6:5:55:GRAPE:6,parámetros
+capas:6:5:55:GRAPE:30,pulsos
+capas:6:5:56:GRAPE:5,parámetros fijos
+capas:6:5:56:GRAPE:6,parámetros
+capas:6:5:56:GRAPE:30,pulsos
+capas:6:5:57:GRAPE:5,parámetros fijos
+capas:6:5:57:GRAPE:6,parámetros
+capas:6:5:57:GRAPE:30,pulsos
+capas:6:5:58:GRAPE:5,parámetros fijos
+capas:6:5:58:GRAPE:6,parámetros
+capas:6:5:58:GRAPE:30,pulsos
+capas:6:5:59:GRAPE:5,parámetros fijos
+capas:6:5:59:GRAPE:6,parámetros
+capas:6:5:59:GRAPE:30,pulsos
+capas:6:5:60:GRAPE:5,parámetros fijos
+capas:6:5:60:GRAPE:6,parámetros
+capas:6:5:60:GRAPE:30,pulsos
+capas:6:5:61:GRAPE:5,parámetros fijos
+capas:6:5:61:GRAPE:6,parámetros
+capas:6:5:61:GRAPE:30,pulsos
+capas:8:5:42:GRAPE:7,parámetros fijos
+capas:8:5:42:GRAPE:8,parámetros
+capas:8:5:42:GRAPE:40,pulsos
+capas:8:5:43:GRAPE:7,parámetros fijos
+capas:8:5:43:GRAPE:8,parámetros
+capas:8:5:43:GRAPE:40,pulsos
+capas:8:5:44:GRAPE:7,parámetros fijos
+capas:8:5:44:GRAPE:8,parámetros
+capas:8:5:44:GRAPE:40,pulsos
+capas:8:5:45:GRAPE:7,parámetros fijos
+capas:8:5:45:GRAPE:8,parámetros
+capas:8:5:45:GRAPE:40,pulsos
+capas:8:5:46:GRAPE:7,parámetros fijos
+capas:8:5:46:GRAPE:8,parámetros
+capas:8:5:46:GRAPE:40,pulsos
+capas:8:5:47:GRAPE:7,parámetros fijos
+capas:8:5:47:GRAPE:8,parámetros
+capas:8:5:47:GRAPE:40,pulsos
+capas:8:5:48:GRAPE:7,parámetros fijos
+capas:8:5:48:GRAPE:8,parámetros
+capas:8:5:48:GRAPE:40,pulsos
+capas:8:5:49:GRAPE:7,parámetros fijos
+capas:8:5:49:GRAPE:8,parámetros
+capas:8:5:49:GRAPE:40,pulsos
+capas:8:5:50:GRAPE:7,parámetros fijos
+capas:8:5:50:GRAPE:8,parámetros
+capas:8:5:50:GRAPE:40,pulsos
+capas:8:5:51:GRAPE:7,parámetros fijos
+capas:8:5:51:GRAPE:8,parámetros
+capas:8:5:51:GRAPE:40,pulsos
+capas:8:5:52:GRAPE:7,parámetros fijos
+capas:8:5:52:GRAPE:8,parámetros
+capas:8:5:52:GRAPE:40,pulsos
+capas:8:5:53:GRAPE:7,parámetros fijos
+capas:8:5:53:GRAPE:8,parámetros
+capas:8:5:53:GRAPE:40,pulsos
+capas:8:5:54:GRAPE:7,parámetros fijos
+capas:8:5:54:GRAPE:8,parámetros
+capas:8:5:54:GRAPE:40,pulsos
+capas:8:5:55:GRAPE:7,parámetros fijos
+capas:8:5:55:GRAPE:8,parámetros
+capas:8:5:55:GRAPE:40,pulsos
+capas:8:5:56:GRAPE:7,parámetros fijos
+capas:8:5:56:GRAPE:8,parámetros
+capas:8:5:56:GRAPE:40,pulsos
+capas:8:5:57:GRAPE:7,parámetros fijos
+capas:8:5:57:GRAPE:8,parámetros
+capas:8:5:57:GRAPE:40,pulsos
+capas:8:5:58:GRAPE:7,parámetros fijos
+capas:8:5:58:GRAPE:8,parámetros
+capas:8:5:58:GRAPE:40,pulsos
+capas:8:5:59:GRAPE:7,parámetros fijos
+capas:8:5:59:GRAPE:8,parámetros
+capas:8:5:59:GRAPE:40,pulsos
+capas:8:5:60:GRAPE:7,parámetros fijos
+capas:8:5:60:GRAPE:8,parámetros
+capas:8:5:60:GRAPE:40,pulsos
+capas:8:5:61:GRAPE:7,parámetros fijos
+capas:8:5:61:GRAPE:8,parámetros
+capas:8:5:61:GRAPE:40,pulsos
+capas:10:5:42:GRAPE:9,parámetros fijos
+capas:10:5:42:GRAPE:10,parámetros
+capas:10:5:42:GRAPE:50,pulsos
+capas:10:5:43:GRAPE:9,parámetros fijos
+capas:10:5:43:GRAPE:10,parámetros
+capas:10:5:43:GRAPE:50,pulsos
+capas:10:5:44:GRAPE:9,parámetros fijos
+capas:10:5:44:GRAPE:10,parámetros
+capas:10:5:44:GRAPE:50,pulsos
+capas:10:5:45:GRAPE:9,parámetros fijos
+capas:10:5:45:GRAPE:10,parámetros
+capas:10:5:45:GRAPE:50,pulsos
+capas:10:5:46:GRAPE:9,parámetros fijos
+capas:10:5:46:GRAPE:10,parámetros
+capas:10:5:46:GRAPE:50,pulsos
+capas:10:5:47:GRAPE:9,parámetros fijos
+capas:10:5:47:GRAPE:10,parámetros
+capas:10:5:47:GRAPE:50,pulsos
+capas:10:5:48:GRAPE:9,parámetros fijos
+capas:10:5:48:GRAPE:10,parámetros
+capas:10:5:48:GRAPE:50,pulsos
+capas:10:5:49:GRAPE:9,parámetros fijos
+capas:10:5:49:GRAPE:10,parámetros
+capas:10:5:49:GRAPE:50,pulsos
+capas:10:5:50:GRAPE:9,parámetros fijos
+capas:10:5:50:GRAPE:10,parámetros
+capas:10:5:50:GRAPE:50,pulsos
+capas:10:5:51:GRAPE:9,parámetros fijos
+capas:10:5:51:GRAPE:10,parámetros
+capas:10:5:51:GRAPE:50,pulsos
+capas:10:5:52:GRAPE:9,parámetros fijos
+capas:10:5:52:GRAPE:10,parámetros
+capas:10:5:52:GRAPE:50,pulsos
+capas:10:5:53:GRAPE:9,parámetros fijos
+capas:10:5:53:GRAPE:10,parámetros
+capas:10:5:53:GRAPE:50,pulsos
+capas:10:5:54:GRAPE:9,parámetros fijos
+capas:10:5:54:GRAPE:10,parámetros
+capas:10:5:54:GRAPE:50,pulsos
+capas:10:5:55:GRAPE:9,parámetros fijos
+capas:10:5:55:GRAPE:10,parámetros
+capas:10:5:55:GRAPE:50,pulsos
+capas:10:5:56:GRAPE:9,parámetros fijos
+capas:10:5:56:GRAPE:10,parámetros
+capas:10:5:56:GRAPE:50,pulsos
+capas:10:5:57:GRAPE:9,parámetros fijos
+capas:10:5:57:GRAPE:10,parámetros
+capas:10:5:57:GRAPE:50,pulsos
+capas:10:5:58:GRAPE:9,parámetros fijos
+capas:10:5:58:GRAPE:10,parámetros
+capas:10:5:58:GRAPE:50,pulsos
+capas:10:5:59:GRAPE:9,parámetros fijos
+capas:10:5:59:GRAPE:10,parámetros
+capas:10:5:59:GRAPE:50,pulsos
+capas:10:5:60:GRAPE:9,parámetros fijos
+capas:10:5:60:GRAPE:10,parámetros
+capas:10:5:60:GRAPE:50,pulsos
+capas:10:5:61:GRAPE:9,parámetros fijos
+capas:10:5:61:GRAPE:10,parámetros
+capas:10:5:61:GRAPE:50,pulsos
+capas:15:5:42:GRAPE:14,parámetros fijos
+capas:15:5:42:GRAPE:15,parámetros
+capas:15:5:42:GRAPE:75,pulsos
+capas:15:5:43:GRAPE:14,parámetros fijos
+capas:15:5:43:GRAPE:15,parámetros
+capas:15:5:43:GRAPE:75,pulsos
+capas:15:5:44:GRAPE:14,parámetros fijos
+capas:15:5:44:GRAPE:15,parámetros
+capas:15:5:44:GRAPE:75,pulsos
+capas:15:5:45:GRAPE:14,parámetros fijos
+capas:15:5:45:GRAPE:15,parámetros
+capas:15:5:45:GRAPE:75,pulsos
+capas:15:5:46:GRAPE:14,parámetros fijos
+capas:15:5:46:GRAPE:15,parámetros
+capas:15:5:46:GRAPE:75,pulsos
+capas:15:5:47:GRAPE:14,parámetros fijos
+capas:15:5:47:GRAPE:15,parámetros
+capas:15:5:47:GRAPE:75,pulsos
+capas:15:5:48:GRAPE:14,parámetros fijos
+capas:15:5:48:GRAPE:15,parámetros
+capas:15:5:48:GRAPE:75,pulsos
+capas:15:5:49:GRAPE:14,parámetros fijos
+capas:15:5:49:GRAPE:15,parámetros
+capas:15:5:49:GRAPE:75,pulsos
+capas:15:5:50:GRAPE:14,parámetros fijos
+capas:15:5:50:GRAPE:15,parámetros
+capas:15:5:50:GRAPE:75,pulsos
+capas:15:5:51:GRAPE:14,parámetros fijos
+capas:15:5:51:GRAPE:15,parámetros
+capas:15:5:51:GRAPE:75,pulsos
+capas:15:5:52:GRAPE:14,parámetros fijos
+capas:15:5:52:GRAPE:15,parámetros
+capas:15:5:52:GRAPE:75,pulsos
+capas:15:5:53:GRAPE:14,parámetros fijos
+capas:15:5:53:GRAPE:15,parámetros
+capas:15:5:53:GRAPE:75,pulsos
+capas:15:5:54:GRAPE:14,parámetros fijos
+capas:15:5:54:GRAPE:15,parámetros
+capas:15:5:54:GRAPE:75,pulsos
+capas:15:5:55:GRAPE:14,parámetros fijos
+capas:15:5:55:GRAPE:15,parámetros
+capas:15:5:55:GRAPE:75,pulsos
+capas:15:5:56:GRAPE:14,parámetros fijos
+capas:15:5:56:GRAPE:15,parámetros
+capas:15:5:56:GRAPE:75,pulsos
+capas:15:5:57:GRAPE:14,parámetros fijos
+capas:15:5:57:GRAPE:15,parámetros
+capas:15:5:57:GRAPE:75,pulsos
+capas:15:5:58:GRAPE:14,parámetros fijos
+capas:15:5:58:GRAPE:15,parámetros
+capas:15:5:58:GRAPE:75,pulsos
+capas:15:5:59:GRAPE:14,parámetros fijos
+capas:15:5:59:GRAPE:15,parámetros
+capas:15:5:59:GRAPE:75,pulsos
+capas:15:5:60:GRAPE:14,parámetros fijos
+capas:15:5:60:GRAPE:15,parámetros
+capas:15:5:60:GRAPE:75,pulsos
+capas:15:5:61:GRAPE:14,parámetros fijos
+capas:15:5:61:GRAPE:15,parámetros
+capas:15:5:61:GRAPE:75,pulsos
+capas:20:5:42:GRAPE:19,parámetros fijos
+capas:20:5:42:GRAPE:20,parámetros
+capas:20:5:42:GRAPE:100,pulsos
+capas:20:5:43:GRAPE:19,parámetros fijos
+capas:20:5:43:GRAPE:20,parámetros
+capas:20:5:43:GRAPE:100,pulsos
+capas:20:5:44:GRAPE:19,parámetros fijos
+capas:20:5:44:GRAPE:20,parámetros
+capas:20:5:44:GRAPE:100,pulsos
+capas:20:5:45:GRAPE:19,parámetros fijos
+capas:20:5:45:GRAPE:20,parámetros
+capas:20:5:45:GRAPE:100,pulsos
+capas:20:5:46:GRAPE:19,parámetros fijos
+capas:20:5:46:GRAPE:20,parámetros
+capas:20:5:46:GRAPE:100,pulsos
+capas:20:5:47:GRAPE:19,parámetros fijos
+capas:20:5:47:GRAPE:20,parámetros
+capas:20:5:47:GRAPE:100,pulsos
+capas:20:5:48:GRAPE:19,parámetros fijos
+capas:20:5:48:GRAPE:20,parámetros
+capas:20:5:48:GRAPE:100,pulsos
+capas:20:5:49:GRAPE:19,parámetros fijos
+capas:20:5:49:GRAPE:20,parámetros
+capas:20:5:49:GRAPE:100,pulsos
+capas:20:5:50:GRAPE:19,parámetros fijos
+capas:20:5:50:GRAPE:20,parámetros
+capas:20:5:50:GRAPE:100,pulsos
+capas:20:5:51:GRAPE:19,parámetros fijos
+capas:20:5:51:GRAPE:20,parámetros
+capas:20:5:51:GRAPE:100,pulsos
+capas:20:5:52:GRAPE:19,parámetros fijos
+capas:20:5:52:GRAPE:20,parámetros
+capas:20:5:52:GRAPE:100,pulsos
+capas:20:5:53:GRAPE:19,parámetros fijos
+capas:20:5:53:GRAPE:20,parámetros
+capas:20:5:53:GRAPE:100,pulsos
+capas:20:5:54:GRAPE:19,parámetros fijos
+capas:20:5:54:GRAPE:20,parámetros
+capas:20:5:54:GRAPE:100,pulsos
+capas:20:5:55:GRAPE:19,parámetros fijos
+capas:20:5:55:GRAPE:20,parámetros
+capas:20:5:55:GRAPE:100,pulsos
+capas:20:5:56:GRAPE:19,parámetros fijos
+capas:20:5:56:GRAPE:20,parámetros
+capas:20:5:56:GRAPE:100,pulsos
+capas:20:5:57:GRAPE:19,parámetros fijos
+capas:20:5:57:GRAPE:20,parámetros
+capas:20:5:57:GRAPE:100,pulsos
+capas:20:5:58:GRAPE:19,parámetros fijos
+capas:20:5:58:GRAPE:20,parámetros
+capas:20:5:58:GRAPE:100,pulsos
+capas:20:5:59:GRAPE:19,parámetros fijos
+capas:20:5:59:GRAPE:20,parámetros
+capas:20:5:59:GRAPE:100,pulsos
+capas:20:5:60:GRAPE:19,parámetros fijos
+capas:20:5:60:GRAPE:20,parámetros
+capas:20:5:60:GRAPE:100,pulsos
+capas:20:5:61:GRAPE:19,parámetros fijos
+capas:20:5:61:GRAPE:20,parámetros
+capas:20:5:61:GRAPE:100,pulsos
+pulsos por capa:6:1:42:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:42:GRAPE:6,parámetros
+pulsos por capa:6:1:42:GRAPE:6,pulsos
+pulsos por capa:6:1:43:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:43:GRAPE:6,parámetros
+pulsos por capa:6:1:43:GRAPE:6,pulsos
+pulsos por capa:6:1:44:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:44:GRAPE:6,parámetros
+pulsos por capa:6:1:44:GRAPE:6,pulsos
+pulsos por capa:6:1:45:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:45:GRAPE:6,parámetros
+pulsos por capa:6:1:45:GRAPE:6,pulsos
+pulsos por capa:6:1:46:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:46:GRAPE:6,parámetros
+pulsos por capa:6:1:46:GRAPE:6,pulsos
+pulsos por capa:6:1:47:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:47:GRAPE:6,parámetros
+pulsos por capa:6:1:47:GRAPE:6,pulsos
+pulsos por capa:6:1:48:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:48:GRAPE:6,parámetros
+pulsos por capa:6:1:48:GRAPE:6,pulsos
+pulsos por capa:6:1:49:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:49:GRAPE:6,parámetros
+pulsos por capa:6:1:49:GRAPE:6,pulsos
+pulsos por capa:6:1:50:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:50:GRAPE:6,parámetros
+pulsos por capa:6:1:50:GRAPE:6,pulsos
+pulsos por capa:6:1:51:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:51:GRAPE:6,parámetros
+pulsos por capa:6:1:51:GRAPE:6,pulsos
+pulsos por capa:6:1:52:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:52:GRAPE:6,parámetros
+pulsos por capa:6:1:52:GRAPE:6,pulsos
+pulsos por capa:6:1:53:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:53:GRAPE:6,parámetros
+pulsos por capa:6:1:53:GRAPE:6,pulsos
+pulsos por capa:6:1:54:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:54:GRAPE:6,parámetros
+pulsos por capa:6:1:54:GRAPE:6,pulsos
+pulsos por capa:6:1:55:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:55:GRAPE:6,parámetros
+pulsos por capa:6:1:55:GRAPE:6,pulsos
+pulsos por capa:6:1:56:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:56:GRAPE:6,parámetros
+pulsos por capa:6:1:56:GRAPE:6,pulsos
+pulsos por capa:6:1:57:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:57:GRAPE:6,parámetros
+pulsos por capa:6:1:57:GRAPE:6,pulsos
+pulsos por capa:6:1:58:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:58:GRAPE:6,parámetros
+pulsos por capa:6:1:58:GRAPE:6,pulsos
+pulsos por capa:6:1:59:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:59:GRAPE:6,parámetros
+pulsos por capa:6:1:59:GRAPE:6,pulsos
+pulsos por capa:6:1:60:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:60:GRAPE:6,parámetros
+pulsos por capa:6:1:60:GRAPE:6,pulsos
+pulsos por capa:6:1:61:GRAPE:5,parámetros fijos
+pulsos por capa:6:1:61:GRAPE:6,parámetros
+pulsos por capa:6:1:61:GRAPE:6,pulsos
+pulsos por capa:6:2:42:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:42:GRAPE:6,parámetros
+pulsos por capa:6:2:42:GRAPE:12,pulsos
+pulsos por capa:6:2:43:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:43:GRAPE:6,parámetros
+pulsos por capa:6:2:43:GRAPE:12,pulsos
+pulsos por capa:6:2:44:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:44:GRAPE:6,parámetros
+pulsos por capa:6:2:44:GRAPE:12,pulsos
+pulsos por capa:6:2:45:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:45:GRAPE:6,parámetros
+pulsos por capa:6:2:45:GRAPE:12,pulsos
+pulsos por capa:6:2:46:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:46:GRAPE:6,parámetros
+pulsos por capa:6:2:46:GRAPE:12,pulsos
+pulsos por capa:6:2:47:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:47:GRAPE:6,parámetros
+pulsos por capa:6:2:47:GRAPE:12,pulsos
+pulsos por capa:6:2:48:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:48:GRAPE:6,parámetros
+pulsos por capa:6:2:48:GRAPE:12,pulsos
+pulsos por capa:6:2:49:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:49:GRAPE:6,parámetros
+pulsos por capa:6:2:49:GRAPE:12,pulsos
+pulsos por capa:6:2:50:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:50:GRAPE:6,parámetros
+pulsos por capa:6:2:50:GRAPE:12,pulsos
+pulsos por capa:6:2:51:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:51:GRAPE:6,parámetros
+pulsos por capa:6:2:51:GRAPE:12,pulsos
+pulsos por capa:6:2:52:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:52:GRAPE:6,parámetros
+pulsos por capa:6:2:52:GRAPE:12,pulsos
+pulsos por capa:6:2:53:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:53:GRAPE:6,parámetros
+pulsos por capa:6:2:53:GRAPE:12,pulsos
+pulsos por capa:6:2:54:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:54:GRAPE:6,parámetros
+pulsos por capa:6:2:54:GRAPE:12,pulsos
+pulsos por capa:6:2:55:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:55:GRAPE:6,parámetros
+pulsos por capa:6:2:55:GRAPE:12,pulsos
+pulsos por capa:6:2:56:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:56:GRAPE:6,parámetros
+pulsos por capa:6:2:56:GRAPE:12,pulsos
+pulsos por capa:6:2:57:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:57:GRAPE:6,parámetros
+pulsos por capa:6:2:57:GRAPE:12,pulsos
+pulsos por capa:6:2:58:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:58:GRAPE:6,parámetros
+pulsos por capa:6:2:58:GRAPE:12,pulsos
+pulsos por capa:6:2:59:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:59:GRAPE:6,parámetros
+pulsos por capa:6:2:59:GRAPE:12,pulsos
+pulsos por capa:6:2:60:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:60:GRAPE:6,parámetros
+pulsos por capa:6:2:60:GRAPE:12,pulsos
+pulsos por capa:6:2:61:GRAPE:5,parámetros fijos
+pulsos por capa:6:2:61:GRAPE:6,parámetros
+pulsos por capa:6:2:61:GRAPE:12,pulsos
+pulsos por capa:6:3:42:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:42:GRAPE:6,parámetros
+pulsos por capa:6:3:42:GRAPE:18,pulsos
+pulsos por capa:6:3:43:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:43:GRAPE:6,parámetros
+pulsos por capa:6:3:43:GRAPE:18,pulsos
+pulsos por capa:6:3:44:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:44:GRAPE:6,parámetros
+pulsos por capa:6:3:44:GRAPE:18,pulsos
+pulsos por capa:6:3:45:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:45:GRAPE:6,parámetros
+pulsos por capa:6:3:45:GRAPE:18,pulsos
+pulsos por capa:6:3:46:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:46:GRAPE:6,parámetros
+pulsos por capa:6:3:46:GRAPE:18,pulsos
+pulsos por capa:6:3:47:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:47:GRAPE:6,parámetros
+pulsos por capa:6:3:47:GRAPE:18,pulsos
+pulsos por capa:6:3:48:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:48:GRAPE:6,parámetros
+pulsos por capa:6:3:48:GRAPE:18,pulsos
+pulsos por capa:6:3:49:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:49:GRAPE:6,parámetros
+pulsos por capa:6:3:49:GRAPE:18,pulsos
+pulsos por capa:6:3:50:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:50:GRAPE:6,parámetros
+pulsos por capa:6:3:50:GRAPE:18,pulsos
+pulsos por capa:6:3:51:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:51:GRAPE:6,parámetros
+pulsos por capa:6:3:51:GRAPE:18,pulsos
+pulsos por capa:6:3:52:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:52:GRAPE:6,parámetros
+pulsos por capa:6:3:52:GRAPE:18,pulsos
+pulsos por capa:6:3:53:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:53:GRAPE:6,parámetros
+pulsos por capa:6:3:53:GRAPE:18,pulsos
+pulsos por capa:6:3:54:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:54:GRAPE:6,parámetros
+pulsos por capa:6:3:54:GRAPE:18,pulsos
+pulsos por capa:6:3:55:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:55:GRAPE:6,parámetros
+pulsos por capa:6:3:55:GRAPE:18,pulsos
+pulsos por capa:6:3:56:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:56:GRAPE:6,parámetros
+pulsos por capa:6:3:56:GRAPE:18,pulsos
+pulsos por capa:6:3:57:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:57:GRAPE:6,parámetros
+pulsos por capa:6:3:57:GRAPE:18,pulsos
+pulsos por capa:6:3:58:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:58:GRAPE:6,parámetros
+pulsos por capa:6:3:58:GRAPE:18,pulsos
+pulsos por capa:6:3:59:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:59:GRAPE:6,parámetros
+pulsos por capa:6:3:59:GRAPE:18,pulsos
+pulsos por capa:6:3:60:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:60:GRAPE:6,parámetros
+pulsos por capa:6:3:60:GRAPE:18,pulsos
+pulsos por capa:6:3:61:GRAPE:5,parámetros fijos
+pulsos por capa:6:3:61:GRAPE:6,parámetros
+pulsos por capa:6:3:61:GRAPE:18,pulsos
+pulsos por capa:6:5:42:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:42:GRAPE:6,parámetros
+pulsos por capa:6:5:42:GRAPE:30,pulsos
+pulsos por capa:6:5:43:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:43:GRAPE:6,parámetros
+pulsos por capa:6:5:43:GRAPE:30,pulsos
+pulsos por capa:6:5:44:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:44:GRAPE:6,parámetros
+pulsos por capa:6:5:44:GRAPE:30,pulsos
+pulsos por capa:6:5:45:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:45:GRAPE:6,parámetros
+pulsos por capa:6:5:45:GRAPE:30,pulsos
+pulsos por capa:6:5:46:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:46:GRAPE:6,parámetros
+pulsos por capa:6:5:46:GRAPE:30,pulsos
+pulsos por capa:6:5:47:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:47:GRAPE:6,parámetros
+pulsos por capa:6:5:47:GRAPE:30,pulsos
+pulsos por capa:6:5:48:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:48:GRAPE:6,parámetros
+pulsos por capa:6:5:48:GRAPE:30,pulsos
+pulsos por capa:6:5:49:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:49:GRAPE:6,parámetros
+pulsos por capa:6:5:49:GRAPE:30,pulsos
+pulsos por capa:6:5:50:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:50:GRAPE:6,parámetros
+pulsos por capa:6:5:50:GRAPE:30,pulsos
+pulsos por capa:6:5:51:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:51:GRAPE:6,parámetros
+pulsos por capa:6:5:51:GRAPE:30,pulsos
+pulsos por capa:6:5:52:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:52:GRAPE:6,parámetros
+pulsos por capa:6:5:52:GRAPE:30,pulsos
+pulsos por capa:6:5:53:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:53:GRAPE:6,parámetros
+pulsos por capa:6:5:53:GRAPE:30,pulsos
+pulsos por capa:6:5:54:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:54:GRAPE:6,parámetros
+pulsos por capa:6:5:54:GRAPE:30,pulsos
+pulsos por capa:6:5:55:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:55:GRAPE:6,parámetros
+pulsos por capa:6:5:55:GRAPE:30,pulsos
+pulsos por capa:6:5:56:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:56:GRAPE:6,parámetros
+pulsos por capa:6:5:56:GRAPE:30,pulsos
+pulsos por capa:6:5:57:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:57:GRAPE:6,parámetros
+pulsos por capa:6:5:57:GRAPE:30,pulsos
+pulsos por capa:6:5:58:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:58:GRAPE:6,parámetros
+pulsos por capa:6:5:58:GRAPE:30,pulsos
+pulsos por capa:6:5:59:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:59:GRAPE:6,parámetros
+pulsos por capa:6:5:59:GRAPE:30,pulsos
+pulsos por capa:6:5:60:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:60:GRAPE:6,parámetros
+pulsos por capa:6:5:60:GRAPE:30,pulsos
+pulsos por capa:6:5:61:GRAPE:5,parámetros fijos
+pulsos por capa:6:5:61:GRAPE:6,parámetros
+pulsos por capa:6:5:61:GRAPE:30,pulsos
+pulsos por capa:6:10:42:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:42:GRAPE:6,parámetros
+pulsos por capa:6:10:42:GRAPE:60,pulsos
+pulsos por capa:6:10:43:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:43:GRAPE:6,parámetros
+pulsos por capa:6:10:43:GRAPE:60,pulsos
+pulsos por capa:6:10:44:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:44:GRAPE:6,parámetros
+pulsos por capa:6:10:44:GRAPE:60,pulsos
+pulsos por capa:6:10:45:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:45:GRAPE:6,parámetros
+pulsos por capa:6:10:45:GRAPE:60,pulsos
+pulsos por capa:6:10:46:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:46:GRAPE:6,parámetros
+pulsos por capa:6:10:46:GRAPE:60,pulsos
+pulsos por capa:6:10:47:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:47:GRAPE:6,parámetros
+pulsos por capa:6:10:47:GRAPE:60,pulsos
+pulsos por capa:6:10:48:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:48:GRAPE:6,parámetros
+pulsos por capa:6:10:48:GRAPE:60,pulsos
+pulsos por capa:6:10:49:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:49:GRAPE:6,parámetros
+pulsos por capa:6:10:49:GRAPE:60,pulsos
+pulsos por capa:6:10:50:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:50:GRAPE:6,parámetros
+pulsos por capa:6:10:50:GRAPE:60,pulsos
+pulsos por capa:6:10:51:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:51:GRAPE:6,parámetros
+pulsos por capa:6:10:51:GRAPE:60,pulsos
+pulsos por capa:6:10:52:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:52:GRAPE:6,parámetros
+pulsos por capa:6:10:52:GRAPE:60,pulsos
+pulsos por capa:6:10:53:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:53:GRAPE:6,parámetros
+pulsos por capa:6:10:53:GRAPE:60,pulsos
+pulsos por capa:6:10:54:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:54:GRAPE:6,parámetros
+pulsos por capa:6:10:54:GRAPE:60,pulsos
+pulsos por capa:6:10:55:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:55:GRAPE:6,parámetros
+pulsos por capa:6:10:55:GRAPE:60,pulsos
+pulsos por capa:6:10:56:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:56:GRAPE:6,parámetros
+pulsos por capa:6:10:56:GRAPE:60,pulsos
+pulsos por capa:6:10:57:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:57:GRAPE:6,parámetros
+pulsos por capa:6:10:57:GRAPE:60,pulsos
+pulsos por capa:6:10:58:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:58:GRAPE:6,parámetros
+pulsos por capa:6:10:58:GRAPE:60,pulsos
+pulsos por capa:6:10:59:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:59:GRAPE:6,parámetros
+pulsos por capa:6:10:59:GRAPE:60,pulsos
+pulsos por capa:6:10:60:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:60:GRAPE:6,parámetros
+pulsos por capa:6:10:60:GRAPE:60,pulsos
+pulsos por capa:6:10:61:GRAPE:5,parámetros fijos
+pulsos por capa:6:10:61:GRAPE:6,parámetros
+pulsos por capa:6:10:61:GRAPE:60,pulsos

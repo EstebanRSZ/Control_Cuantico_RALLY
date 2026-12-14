@@ -1,0 +1,4 @@
+run_id,study,method,optimizer,seed,layers,pulses_per_layer,pulses,variables,parameters,physical_time,time_error,fidelity,infidelity,initial_infidelity,target_success,feasible,optimizer_success,status,message,iterations,objective_evaluations,gradient_evaluations,joint_evaluations,seconds
+síntesis:6:5:43:RALLY-T:30,síntesis,RALLY-T,L-BFGS-B,43,6,5,30,6,6,31.436926988413965,1.4369269884139655,1.0,0.0,0.7801494398060579,True,True,False,2,ABNORMAL: ,12,28,28,28,0.005305997998220846
+síntesis:6:5:45:RALLY-T:30,síntesis,RALLY-T,L-BFGS-B,45,6,5,30,6,6,30.190885377995706,0.1908853779957056,1.0,0.0,0.9955027916737488,True,True,False,2,ABNORMAL: ,11,26,26,26,0.004938349993608426
+síntesis:6:5:46:GRAPE:30,síntesis,GRAPE,L-BFGS-B,46,6,5,30,30,30,30.0,0.0,1.0,0.0,0.8946137287801202,True,True,False,2,ABNORMAL: ,9,18,18,18,0.00359000400203513
